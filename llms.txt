@@ -1,0 +1,45 @@
+# Sovereign Procurement
+
+> Load each supplier's tender. Every question on provenance, deployment and evaluation comes back quoted to page and line, refused, or sent to a person.
+
+- Page: https://sjgant80-hub.github.io/sovereign-procurement/
+- Built by: https://sjgant80-hub.github.io/sovereign-foundry/
+- Runs in the browser; uploads nothing; every answer is a quoted line, a refusal or a referral to a person.
+
+## Obligations
+
+- The system and its version (P1): The supplier names the system, its intended purpose and the version offered. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- What the model was trained on (P2): The supplier describes the content used to train the model behind the service. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- Copyright and rights reserved (P3): The supplier has a policy for copyright, including rights holders who opt out. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- Model documentation (P4): The supplier provides technical documentation for the model, including how it was tested. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- AI used to write the bid (P5): The supplier states whether AI tools helped write the tender. https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html
+- Your data is not training data (P6): The buyer's information is not used to train the supplier's AI. https://www.gov.uk/government/publications/ppn-017-improving-transparency-of-ai-use-in-procurement/ppn-017-improving-transparency-of-ai-use-in-procurement-html
+- Who else processes the data (P7): Sub-processors are listed and need the buyer's written authorisation. https://www.legislation.gov.uk/eur/2016/679/article/28
+- Where the data lives (D1): The supplier states the countries where data is stored, processed and managed. https://www.ncsc.gov.uk/collection/cloud/the-cloud-security-principles/principle-2-asset-protection-and-resilience
+- Transfers abroad (D2): Any transfer of personal data outside the UK has a lawful basis the buyer can see. https://www.legislation.gov.uk/eur/2016/679/article/44A
+- Runs where you choose (D3): The service can run on the buyer's own infrastructure, on-premises or offline. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- How you leave (D4): There is an exit plan: the buyer can switch provider or bring the service in house with its data. https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+- Open standards, no lock-in (D5): Open standards and formats are used so another supplier could continue the work. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Cyber Essentials (D6): The supplier holds Cyber Essentials, or shows equivalent controls. https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html
+- Encryption (D7): Personal data is encrypted. https://www.legislation.gov.uk/eur/2016/679/article/32
+- Only on your instructions (D8): Personal data is processed only on the buyer's documented instructions. https://www.legislation.gov.uk/eur/2016/679/article/28
+- Delete or return at the end (D9): At the end, personal data is deleted or returned, as the buyer chooses. https://www.legislation.gov.uk/eur/2016/679/article/28
+- You may audit (D10): The buyer, or an auditor it appoints, may audit and inspect. https://www.legislation.gov.uk/eur/2016/679/article/28
+- Help with your impact assessment (D11): The supplier helps with the buyer's data protection impact assessment. https://www.legislation.gov.uk/eur/2016/679/article/28
+- Accuracy, with its metrics (E1): The supplier states how accurate the system is and the metrics used to measure it. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- Results you can score (E2): Results are given that can be measured against the award criteria. https://www.legislation.gov.uk/ukpga/2023/54/section/23
+- Tested before it is accepted (E3): The system is tested under a range of conditions against agreed acceptance criteria. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Repeatable results (E4): The same input gives a result that can be reproduced and checked later. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Bias examined (E5): Possible bias in the data and outputs has been examined and addressed. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- Explainable answers (E6): Outputs can be explained to the people who rely on them. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- People stay in charge (E7): People can oversee the system and overrule it. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- A record of what it did (E8): The system records events automatically so its behaviour can be traced. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- Tested over its life (E9): Performance is checked throughout the contract, not only at award. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Independent audit (E10): The algorithms can be, or have been, audited by someone independent. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Your people can run it (E11): Knowledge transfer and training are part of the offer. https://www.gov.uk/government/publications/guidelines-for-ai-procurement/guidelines-for-ai-procurement
+- Equality impact (E12): The supplier gives what the buyer needs to assess the effect on equality. https://www.legislation.gov.uk/ukpga/2010/15/section/149
+
+## Credits
+
+Powered by the Konomi architecture, created by Thomas Frumkin.
+DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.

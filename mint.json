@@ -1,0 +1,513 @@
+{
+  "format": "foundry-mint/1",
+  "spec": {
+    "slug": "sovereign-procurement",
+    "name": "Sovereign Procurement",
+    "sha256": "9381c4c9c4c2e4c3bcb93cff4a98f5fab88fcf8e2fd0c9981cecdc590b57143b"
+  },
+  "cubes": [
+    {
+      "path": "product/boot.mjs",
+      "sha256": "dfe40572e2e2e4df0dc10687f23bb985a3020e7d88d063ebd5eea16eec0bc76b"
+    },
+    {
+      "path": "product/console.mjs",
+      "sha256": "f63fa2218bf0d5320d493859e5317c194fa6fb545f5b9a76a6948f6cd988d4b3"
+    },
+    {
+      "path": "product/flow.mjs",
+      "sha256": "8c2ef36a1ce60c395b70cd1c03b78e871424a7fcfb55dd94c8ed1cbca92ab94e"
+    },
+    {
+      "path": "product/proof.mjs",
+      "sha256": "ffacd7cdf22ad585c49bc467696349226599da824c04e2a6a505a89aaaa56ea6"
+    },
+    {
+      "path": "product/report.mjs",
+      "sha256": "5ba13f288748f74a16adc77b8a0f2e5cf63409791be6a3c5a30a4ee2b169a85d"
+    },
+    {
+      "path": "product/rerun.mjs",
+      "sha256": "cc14c0026a056dc615ccb0884652fa88af4d10c5112807bd2e164539c3caa349"
+    },
+    {
+      "path": "src/checks.mjs",
+      "sha256": "e496900c65b06cf685180198e08cce576bbb08be1b9a6418d6a0b00ac259969f"
+    },
+    {
+      "path": "src/docs.mjs",
+      "sha256": "bdfb2ad11a3e542a20cc564378895884f63de4939758d8206b4827307f985f0f"
+    },
+    {
+      "path": "src/engine.mjs",
+      "sha256": "a791c5a7933ecb3d9c6baf1a753da87559f9358bd735544d9725c1f793f77d3f"
+    },
+    {
+      "path": "src/loader.mjs",
+      "sha256": "11a0afc7e7538d6f88b00f32df2faaff6fe041569803f222cc35b68bd41615db"
+    },
+    {
+      "path": "src/mutate.mjs",
+      "sha256": "df028abc0a0efc611177f14888008e8edf324e3a47d48222483e3b68dc1705a6"
+    },
+    {
+      "path": "src/prove.mjs",
+      "sha256": "516a520b8621f6ec6f4501da2d13fc04a963149bf391e8fda43cc2c47d142b89"
+    },
+    {
+      "path": "src/quotes.mjs",
+      "sha256": "7cea3f534b6097ef82e09a1a7256995392c8cf53260aba2a41f379086695cbc7"
+    },
+    {
+      "path": "src/receipt.mjs",
+      "sha256": "cd3d7d781c3ed1c280248505283559d4411872aeef2ed2a219674559b12bda60"
+    },
+    {
+      "path": "src/spec.mjs",
+      "sha256": "7c32452742221fc271b6ec352a30d328e8a1daae70b6afbbfe3e5229d15a766e"
+    },
+    {
+      "path": "src/strict.mjs",
+      "sha256": "ea45d4f495d6c2fbc692de6870d696e644aa44380f89312ae96ab5254e7ff69c"
+    },
+    {
+      "path": "src/zip.mjs",
+      "sha256": "94cf43b1823b4c869d683d217d6edf6c8f79ab38e54af81f247a327d8138e492"
+    },
+    {
+      "path": "vendor/VENDOR.json",
+      "sha256": "fe37a90dd03bdc877ed13b304b66521c640fb3c8ccebe77ded45c144e04f3235"
+    },
+    {
+      "path": "vendor/house/crystal.js",
+      "sha256": "c165c90a3b964c7025f8ac40bf928dac06e3b3932ed4f39fcbbbbbd0c2eb6d90"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/inflate.mjs",
+      "sha256": "c8bdc18b3dd2583635a7e050c00ba1a246fbf2adeba49783b3a37e393c71e36b"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/pdffont.mjs",
+      "sha256": "eda92fb8e374cc5ba9df30b647fe54cea2d4c3be53023d80a7d0585498178894"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/pdfsyntax.mjs",
+      "sha256": "58e9796d6f9b2c6ad4979727936ef502d718cb6b53a74f3b6c961ae5bb5d251f"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/pdftext.mjs",
+      "sha256": "ea6d05e901726ff00153912ec7c2000b72ca9799796053528412a5b6f8faa609"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/protocol.mjs",
+      "sha256": "cb92b065bc5bd5ff6aa66599bb9bed8aececa6fe20947675b3d8a3eabfee81c2"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/read.mjs",
+      "sha256": "834d09c4145807868891997ac982e9bdfc1c2bbc6501e329ed5a12076d665826"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/receipt.mjs",
+      "sha256": "8a4b21113270fd297a4b9bdb1a11c9d6d79a056e33f757a59204a7ffb05139fd"
+    },
+    {
+      "path": "vendor/kernels/defensible/src/review.mjs",
+      "sha256": "d78b37b910d6af5f602fe395976441d142da64e3de4c1cb6613f2d50733e197f"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/cd.mjs",
+      "sha256": "09e55382e0a46bb8ac3179275017616c7266fc4cc53f70bacb5297d8dd80ff79"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/rat.mjs",
+      "sha256": "4be41a4b002ae4ba423da924a5e5d09f96397715387a45ac447740fd8b5cf396"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/rng.mjs",
+      "sha256": "7ec0df4f6162e4b8a51b38abd69e0d8b9165d6757d5351acf7db5c90effd7525"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/seam.mjs",
+      "sha256": "7d7578d12f5111eb4f244a9078ce4b5725a1fc79beee26aeaa9e77c8df1b317d"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/value.mjs",
+      "sha256": "e9f24730d2d8668aa810b4e3175c87ff2cf97c7c9594e7c67957fe583272daaf"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/fifth-number/src/zerodiv.mjs",
+      "sha256": "e24da4f8752904edc1927ccf135218e2d25cd8dc28b827f14c591f4b8df81ca6"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/light/codec.mjs",
+      "sha256": "4f018272a05989fe8fbd0f675e0460b35365710a174a88dbf628165ef21f431d"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/light/sha256.mjs",
+      "sha256": "cf60afffd36df071b277da214ed61a7b3f4923e443bfadb06656bb7da4756bc1"
+    },
+    {
+      "path": "vendor/kernels/defensible/vendor/light/vault.mjs",
+      "sha256": "827cc46f9782911a7a67a44733bdebb4bd3f3f35de8287afd9b4b064b3f7d0ad"
+    },
+    {
+      "path": "vendor/kernels/matrix/matrix.mjs",
+      "sha256": "7d8a080a056bed93cf9797d958e1edb31666b0f3a4127ab06b0d5fad4451be0d"
+    },
+    {
+      "path": "vendor/src/evidence.mjs",
+      "sha256": "99e3476f973d901f77c0c2f14f7ca6b0e4e73327a2db10d9b4c8445f7a3b559e"
+    },
+    {
+      "path": "vendor/witness/witness.mjs",
+      "sha256": "54ee52fd685b67d4bcb19609b65a25fc24b040a1aaf08bc7017bad852b7d9fbb"
+    },
+    {
+      "path": "vendor/workbench/src/canon.mjs",
+      "sha256": "b0a0178c87d024876cadca967c82b77b61ad5708d59ea337c2a55394ab725586"
+    },
+    {
+      "path": "vendor/workbench/src/ingest.mjs",
+      "sha256": "60dc49b7d4c3d3b8657517265e758c840bcd449481556823c8cab362fb9245ce"
+    },
+    {
+      "path": "vendor/workbench/vendor/light/sha256.mjs",
+      "sha256": "cf60afffd36df071b277da214ed61a7b3f4923e443bfadb06656bb7da4756bc1"
+    }
+  ],
+  "gates": [
+    {
+      "id": "contract",
+      "name": "The spec is complete",
+      "total": 38,
+      "passed": 38
+    },
+    {
+      "id": "sources",
+      "name": "Quoted word for word",
+      "total": 60,
+      "passed": 60
+    },
+    {
+      "id": "proof",
+      "name": "The proof battery",
+      "total": 1154,
+      "passed": 1154
+    },
+    {
+      "id": "words",
+      "name": "Every evidence word proven",
+      "total": 97,
+      "passed": 97
+    },
+    {
+      "id": "code",
+      "name": "Planted bugs in the decision code",
+      "total": 118,
+      "passed": 118
+    },
+    {
+      "id": "fuzz",
+      "name": "Hostile input",
+      "total": 260,
+      "passed": 260
+    },
+    {
+      "id": "integrity",
+      "name": "Cube bytes equal their pins",
+      "total": 24,
+      "passed": 24
+    },
+    {
+      "id": "page",
+      "name": "The house ship gate",
+      "total": 11,
+      "passed": 11
+    }
+  ],
+  "rows": {
+    "system": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "training_data": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "copyright": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "documentation": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "ai_in_bid": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "no_training": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "subprocessors": {
+      "lines": 3,
+      "negated": 16,
+      "words": 2,
+      "ok": true
+    },
+    "location": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "transfers": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "own_hosting": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "exit": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "open_standards": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "cyber": {
+      "lines": 2,
+      "negated": 16,
+      "words": 2,
+      "ok": true
+    },
+    "encryption": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "instructions": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "delete_return": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "audit": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "dpia": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "accuracy": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "measurable": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "acceptance": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "reproducible": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "bias": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "explain": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "oversight": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "logs": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "monitoring": {
+      "lines": 4,
+      "negated": 32,
+      "words": 4,
+      "ok": true
+    },
+    "independent": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "transfer_knowledge": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    },
+    "equality": {
+      "lines": 3,
+      "negated": 24,
+      "words": 3,
+      "ok": true
+    }
+  },
+  "samples": [
+    {
+      "id": "northwind",
+      "supplier": "Northwind AI",
+      "evidenced": 26,
+      "refused": 3,
+      "toAPerson": 1
+    },
+    {
+      "id": "harbour",
+      "supplier": "Harbour Systems",
+      "evidenced": 3,
+      "refused": 25,
+      "toAPerson": 2
+    }
+  ],
+  "paraphrase": {
+    "total": 20,
+    "caught": 0,
+    "missed": [
+      {
+        "obligation": "delete_return",
+        "line": "When the agreement ends we hand your records back to you or wipe them."
+      },
+      {
+        "obligation": "location",
+        "line": "The servers sit in Slough and Manchester and nothing is copied out."
+      },
+      {
+        "obligation": "exit",
+        "line": "You can take your records with you if you move to another firm."
+      },
+      {
+        "obligation": "oversight",
+        "line": "A person checks every suggestion before anything is acted on."
+      },
+      {
+        "obligation": "accuracy",
+        "line": "We measured how often it is right: 94 times in 100."
+      },
+      {
+        "obligation": "no_training",
+        "line": "It will not learn from anything you send us."
+      },
+      {
+        "obligation": "transfer_knowledge",
+        "line": "Our people will teach yours how to run it."
+      },
+      {
+        "obligation": "logs",
+        "line": "Everything the system does is written down and kept."
+      },
+      {
+        "obligation": "own_hosting",
+        "line": "The whole thing can be installed inside your building."
+      },
+      {
+        "obligation": "subprocessors",
+        "line": "No other company touches your information unless you agree."
+      },
+      {
+        "obligation": "encryption",
+        "line": "Data is scrambled so that nobody without the key can read it."
+      },
+      {
+        "obligation": "audit",
+        "line": "You may come and check our work whenever you wish."
+      },
+      {
+        "obligation": "bias",
+        "line": "We looked for unfair treatment of any group and fixed what we found."
+      },
+      {
+        "obligation": "explain",
+        "line": "Staff can see which sentence each answer came from."
+      },
+      {
+        "obligation": "training_data",
+        "line": "We can tell you what the model learned from."
+      },
+      {
+        "obligation": "reproducible",
+        "line": "Ask twice with the same question and you get the same reply."
+      },
+      {
+        "obligation": "cyber",
+        "line": "Our security is certified against the government scheme for suppliers."
+      },
+      {
+        "obligation": "monitoring",
+        "line": "We keep an eye on quality for as long as you use it."
+      },
+      {
+        "obligation": "independent",
+        "line": "An outside firm has reviewed how the model behaves."
+      },
+      {
+        "obligation": "ai_in_bid",
+        "line": "A chatbot helped us word parts of this response."
+      }
+    ]
+  },
+  "reviewed": []
+}

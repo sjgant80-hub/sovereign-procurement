@@ -1,0 +1,17 @@
+{
+  "name": "Sovereign Procurement",
+  "short_name": "Sovereign Procurement",
+  "description": "Load each supplier's tender. Every question on provenance, deployment and evaluation comes back quoted to page and line, refused, or sent to a person.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#02070c",
+  "theme_color": "#02070c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

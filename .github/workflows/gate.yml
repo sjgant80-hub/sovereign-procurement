@@ -1,0 +1,24 @@
+name: gate
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: product
+      - uses: actions/checkout@v4
+        with:
+          repository: sjgant80-hub/sovereign-foundry
+          ref: fc21ed2a29b2b06c629e76d1b1127da4e5a71f0a
+          path: foundry
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build from spec.json and run all eight gates
+        run: node foundry/scripts/foundry.mjs product/spec.json --out rebuilt
+      - name: Every published file is the file the gate wrote
+        run: |
+          for f in rebuilt/* rebuilt/.nojekyll; do cmp "$f" "product/${f#rebuilt/}" && echo "same ${f#rebuilt/}"; done
