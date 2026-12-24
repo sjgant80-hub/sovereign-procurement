@@ -12,11 +12,11 @@
     },
     {
       "path": "product/console.mjs",
-      "sha256": "f63fa2218bf0d5320d493859e5317c194fa6fb545f5b9a76a6948f6cd988d4b3"
+      "sha256": "92ceb52951b26e4b68765f6480bf9780b8d48074600ee2e4ea8e1e3762d008c4"
     },
     {
       "path": "product/flow.mjs",
-      "sha256": "8c2ef36a1ce60c395b70cd1c03b78e871424a7fcfb55dd94c8ed1cbca92ab94e"
+      "sha256": "1b4e0723cf7f4cb3e53c3abe77bf83df5e16385f58abd7975bc23db7a419d0cb"
     },
     {
       "path": "product/proof.mjs",
@@ -32,7 +32,7 @@
     },
     {
       "path": "src/checks.mjs",
-      "sha256": "e496900c65b06cf685180198e08cce576bbb08be1b9a6418d6a0b00ac259969f"
+      "sha256": "76a05bee10dea8fd7bffede69bd4019b2d71e4262e9be9388ab067e9bf81e68a"
     },
     {
       "path": "src/docs.mjs",
@@ -40,11 +40,11 @@
     },
     {
       "path": "src/engine.mjs",
-      "sha256": "a791c5a7933ecb3d9c6baf1a753da87559f9358bd735544d9725c1f793f77d3f"
+      "sha256": "062ca3e34f82dbdaf14715273f8b916e9dc707473ed2f6d57eb3de98d1d37759"
     },
     {
       "path": "src/loader.mjs",
-      "sha256": "11a0afc7e7538d6f88b00f32df2faaff6fe041569803f222cc35b68bd41615db"
+      "sha256": "1272098dc91347e9b7445225e7c2b0de57837c75162dc3aa621fee0af3d720db"
     },
     {
       "path": "src/mutate.mjs",
@@ -52,7 +52,7 @@
     },
     {
       "path": "src/prove.mjs",
-      "sha256": "516a520b8621f6ec6f4501da2d13fc04a963149bf391e8fda43cc2c47d142b89"
+      "sha256": "3a50d1b804e2b3722a7b9a23d40566c98675b54634d95041a3e8f56c0e7755a5"
     },
     {
       "path": "src/quotes.mjs",
@@ -76,7 +76,7 @@
     },
     {
       "path": "vendor/VENDOR.json",
-      "sha256": "fe37a90dd03bdc877ed13b304b66521c640fb3c8ccebe77ded45c144e04f3235"
+      "sha256": "d32f61491c5dc52b3fb83fe0ff1cc590780b93910481ca79b4b0b1ee73927171"
     },
     {
       "path": "vendor/house/crystal.js",
@@ -159,6 +159,34 @@
       "sha256": "99e3476f973d901f77c0c2f14f7ca6b0e4e73327a2db10d9b4c8445f7a3b559e"
     },
     {
+      "path": "vendor/store/kernel/sha256.mjs",
+      "sha256": "14a021c92ef5cf97cb8096bed5230e96c4f58cfe7877e2ad9b50f3d4f1cc23e9"
+    },
+    {
+      "path": "vendor/store/page/nodecrypto.mjs",
+      "sha256": "c444b764918403833bf443db274eff8fb9612b6f94be8265fffed538702bb413"
+    },
+    {
+      "path": "vendor/store/record/panel.mjs",
+      "sha256": "d535441f410b3bfd893235d380f2d99f20fc56d0d8b4b69c53d93e0435084822"
+    },
+    {
+      "path": "vendor/store/record/record.mjs",
+      "sha256": "c6b4ae1a52bfc4fb9dbc319dc59448cfe5bc812a0f5df554d1475ab5a106057f"
+    },
+    {
+      "path": "vendor/store/record/shelf.mjs",
+      "sha256": "40dca24f74e9c1f380feafeb3ba2276b0935151f2d31653ce4c5ab046012c6e4"
+    },
+    {
+      "path": "vendor/store/vendor/seam/assertion.mjs",
+      "sha256": "9e95145009312e3a9b6e3473e1e7845d11532c6d58f60e261c8416913c3a1201"
+    },
+    {
+      "path": "vendor/store/vendor/seam/crossing.mjs",
+      "sha256": "ff056964c9b1da55dbef0b510dd1cab67b7dbf1d2305d19d6cbccbfe5b4d259b"
+    },
+    {
       "path": "vendor/witness/witness.mjs",
       "sha256": "54ee52fd685b67d4bcb19609b65a25fc24b040a1aaf08bc7017bad852b7d9fbb"
     },
@@ -191,8 +219,8 @@
     {
       "id": "proof",
       "name": "The proof battery",
-      "total": 1154,
-      "passed": 1154
+      "total": 1170,
+      "passed": 1170
     },
     {
       "id": "words",
@@ -209,14 +237,14 @@
     {
       "id": "fuzz",
       "name": "Hostile input",
-      "total": 260,
-      "passed": 260
+      "total": 340,
+      "passed": 340
     },
     {
       "id": "integrity",
       "name": "Cube bytes equal their pins",
-      "total": 24,
-      "passed": 24
+      "total": 31,
+      "passed": 31
     },
     {
       "id": "page",
