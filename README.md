@@ -15,7 +15,7 @@ Built by [Sovereign Foundry](https://sjgant80-hub.github.io/sovereign-foundry/) 
 
 Open `index.html` from disk or serve the folder from any static host. Nothing is uploaded.
 
-Press Save under "Keep what you proved" and the quoted lines are kept in your browser, one record for each supplier, to look up later. Each is read back from its page first.
+Under "Ask the files, and keep what you proved", type a question and get the line that answers it, or the nearest lines to choose from. Press Save or Keep and the lines are kept in your browser, one record for each supplier, to look up later. Each is read back from its page first.
 
 ## What the gate proved at build time
 
@@ -25,7 +25,7 @@ Press Save under "Keep what you proved" and the quoted lines are kept in your br
 - Every evidence word proven: 97 of 97
 - Planted bugs in the decision code: 118 of 118
 - Hostile input: 340 of 340
-- Cube bytes equal their pins: 31 of 31
+- Cube bytes equal their pins: 38 of 38
 - The house ship gate: 11 of 11
 
 Reworded evidence: 0 of 20 lines found. A missed line is a refusal, never a pass.
