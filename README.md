@@ -25,7 +25,7 @@ Under "Ask the files, and keep what you proved", type a question and get the lin
 - Every evidence word proven: 97 of 97
 - Planted bugs in the decision code: 118 of 118
 - Hostile input: 340 of 340
-- Cube bytes equal their pins: 38 of 38
+- Cube bytes equal their pins: 39 of 39
 - The house ship gate: 11 of 11
 
 Reworded evidence: 0 of 20 lines found. A missed line is a refusal, never a pass.
