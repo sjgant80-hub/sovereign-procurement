@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: sjgant80-hub/sovereign-foundry
-          ref: b828962fb5b681dadf348098e3d3294ef636982e
+          ref: 538e90f09fda5cfa44b9ef6f6479391444d0519d
           path: foundry
       - uses: actions/setup-node@v4
         with:
